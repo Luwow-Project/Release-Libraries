@@ -16,6 +16,12 @@
 [submodule "libraries/net"]
 	path = libraries/net
 	url = https://github.com/Luwow-Project/Net
+[submodule "libraries/theme"]
+	path = libraries/theme
+	url = https://github.com/TenebrisNoctua/Theme
 [submodule "extern/libuv"]
 	path = extern/libuv
 	url = https://github.com/libuv/libuv
+[submodule "libraries/canvas"]
+	path = libraries/canvas
+	url = https://github.com/Luwow-Project/Canvas
