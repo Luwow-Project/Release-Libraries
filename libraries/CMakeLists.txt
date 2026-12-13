@@ -8,9 +8,11 @@ set(FS_ROOT ${CMAKE_CURRENT_LIST_DIR}/fs)
 set(IO_ROOT ${CMAKE_CURRENT_LIST_DIR}/io)
 set(NET_ROOT ${CMAKE_CURRENT_LIST_DIR}/net)
 set(SIGNAL_ROOT ${CMAKE_CURRENT_LIST_DIR}/signal)
+set(CANVAS_ROOT ${CMAKE_CURRENT_LIST_DIR}/canvas)
+set(THEME_ROOT ${CMAKE_CURRENT_LIST_DIR}/theme)
 set(LIBUV_ROOT ${CMAKE_CURRENT_LIST_DIR}/../extern/libuv)
 
-set(LUWOW_LIBRARIES task fs io signal net gui)
+set(LUWOW_LIBRARIES task fs signal gui canvas theme)
 
 # Each library's DLL from its src folder
 foreach(name IN LISTS LUWOW_LIBRARIES)

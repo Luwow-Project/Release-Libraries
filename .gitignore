@@ -7,3 +7,6 @@ scripts/
 /release-bin/
 /types/
 *.zip
+build-windows
+build-linux
+backups
