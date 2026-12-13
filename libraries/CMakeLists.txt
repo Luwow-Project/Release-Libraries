@@ -12,7 +12,7 @@ set(CANVAS_ROOT ${CMAKE_CURRENT_LIST_DIR}/canvas)
 set(THEME_ROOT ${CMAKE_CURRENT_LIST_DIR}/theme)
 set(LIBUV_ROOT ${CMAKE_CURRENT_LIST_DIR}/../extern/libuv)
 
-set(LUWOW_LIBRARIES task fs signal gui canvas theme)
+set(LUWOW_LIBRARIES gui task fs io net signal canvas theme)
 
 # Each library's DLL from its src folder
 foreach(name IN LISTS LUWOW_LIBRARIES)
